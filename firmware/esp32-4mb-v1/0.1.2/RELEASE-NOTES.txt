@@ -1,0 +1,22 @@
+CCU2MQTT 0.1.2 Stable
+
+Ein einziges aktives Hardwareprofil: klassischer ESP32 mit 4 MB Flash.
+Übersicht mit kompakten Gerätekarten, erkannten Modellen und Rückmeldungen.
+Diagnose nach AlphaESS/Fritz mit Verbindungszuständen und lesbaren Tabellen.
+Tabfolge: Übersicht, Einrichtung, Geräte und Zieltopics, Diagnose, System/Firmware.
+Erhaltener AlphaESS-WLAN-Aufbau mit Suche und zwei getrennten WLAN-Profilen.
+Manuelles Stable-OTA; Updateprüfung und bestätigte Installation sind getrennt.
+WLAN-, Geräte- und Topic-Konfiguration bleiben beim OTA-Wechsel erhalten.
+
+Die Homematic-Brücke liest CCU-Cachewerte und optional CCU-Ereignisse. Sie
+enthält keine Aktor-Schreibpfade oder MQTT-Befehlsabonnements. Modellangaben
+werden über getDeviceDescription gelesen. Aktuelle, veraltete und unbekannte
+Daten bleiben getrennt. Es gibt keine automatische Übernahme aller CCU-Geräte.
+Batteriespannung wird in Volt geführt, Ventilstellung getrennt in Prozent.
+Ein erfolgreicher RPC/Cachewert bestätigt keine neue physische Funkmessung.
+
+Diese Version enthält kein HomeKit. Dauerbetriebs-/Ausfalltests und der
+physische OTA-Wechsel bleiben Teil der weiteren Geräteabnahme. Die zusätzliche
+Webanmeldung ist noch nicht enthalten; Zugang zum lokalen Netz begrenzen.
+MQTT wird durch ein Update nicht eingeschaltet. Bestehende HASS-Abläufe bleiben
+unverändert. Neue Geräte erhalten keine Standortdaten oder Zugangsdaten.

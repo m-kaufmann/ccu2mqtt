@@ -1,0 +1,16 @@
+{
+  "name": "CCU2MQTT",
+  "version": "0.1.2",
+  "channel": "stable",
+  "builds": [
+    {
+      "chipFamily": "ESP32",
+      "ota": {
+        "path": "https://m-kaufmann.github.io/ccu2mqtt/firmware/esp32-4mb-v1/0.1.2/firmware.ota.bin",
+        "md5": "4c7820ed0d50d8668e0056b52f268d8c",
+        "summary": "Geräteübersicht und lesbare Diagnose, Boden-Lesetest, WLAN-Suche und manuelles Stable-OTA. Einstellungen bleiben erhalten; keine Stellbefehle.",
+        "release_url": "https://github.com/m-kaufmann/ccu2mqtt/releases/tag/v0.1.2"
+      }
+    }
+  ]
+}

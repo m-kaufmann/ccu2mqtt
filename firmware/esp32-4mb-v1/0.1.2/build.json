@@ -1,0 +1,41 @@
+{
+  "name": "CCU2MQTT",
+  "version": "0.1.2",
+  "profile": "esp32-4mb-v1",
+  "source_commit": "c25433ed8eee9f0ade4119b0e776a58b86459209",
+  "checkout_commit": "211967083142b8e0894a61ae20c3672cad1b5cfc",
+  "esphome": "2026.10.1",
+  "idf_source_version": "5.5.6",
+  "partition_table": "# Name, Type, SubType, Offset, Size, Flags\notadata,data,ota,0x9000,0x2000,\napp0,app,ota_0,0x10000,0x1d0000,\napp1,app,ota_1,0x1e0000,0x1d0000,\nnvs,data,nvs,0x3b0000,0x50000,\n",
+  "installation": "User-operated OTA only; packaging never contacts a device",
+  "assets": {
+    "LICENSE": {
+      "bytes": 35149,
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "RELEASE-NOTES.txt": {
+      "bytes": 1422,
+      "sha256": "b15152e9c829b9de6189d957c13b42c9c8cf94250db1495887dd760d48452bb9"
+    },
+    "THIRD_PARTY_NOTICES.md": {
+      "bytes": 894,
+      "sha256": "6c9f5230c2048671408440dd2dd09d735e39db2a08d047d9b256a5bb233dbf4d"
+    },
+    "corresponding-sources.tar.gz": {
+      "bytes": 128884961,
+      "sha256": "7795c5d0fd733739bb4ac7eed452df77548d0e42e0b10c228bc60eefdcb595bf"
+    },
+    "firmware.factory.bin": {
+      "bytes": 1213568,
+      "sha256": "b1780f11a5c0fbadb7487bd0f7847a0cb2dd8ea6023ea981af20b6a544ea8e8c"
+    },
+    "firmware.ota.bin": {
+      "bytes": 1148032,
+      "sha256": "5afffd64124f4572ced50ccb948ec22aa269476d8f89e4cc454568aed25d45e7"
+    },
+    "manifest.json": {
+      "bytes": 557,
+      "sha256": "ee2d2d894e58b19312e21bd1e03f96421f6ebb8425943f326c2ce3d8a4db56a1"
+    }
+  }
+}
